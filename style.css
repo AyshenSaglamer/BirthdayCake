@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: #e9a7ad;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+}
+
+/* KART */
+.card {
+  text-align: center;
+}
+
+/* PASTA */
+.cake {
+  position: relative;
+  width: 220px;
+  margin: 0 auto 40px;
+}
+
+/* KAT */
+.layer {
+  height: 36px;
+  background: #9b7c6c;
+  border-radius: 20px;
+  margin-top: 6px;
+  position: relative;
+}
+.layer::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 10px;
+  right: 10px;
+  height: 6px;
+  background: #fff;
+  border-radius: 3px;
+}
+
+
+/* KREMA */
+.icing {
+  position: absolute;
+  top: -12px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background: #fff;
+  border-radius: 20px;
+  z-index: 2;
+}
+
+.icing span {
+  position: absolute;
+  width: 20px;
+  height: 30px;
+  background: #fff;
+  border-radius: 10px;
+  top: 20px;
+  animation: drip 3s ease-in-out infinite;
+}
+
+
+.icing span:nth-child(1) {
+  left: 30px;
+  animation-delay: 0s;
+}
+
+.icing span:nth-child(2) {
+  left: 95px;
+  height: 35px;
+  animation-delay: 1s;
+}
+
+.icing span:nth-child(3) {
+  left: 160px;
+  animation-delay: 2s;
+}
+
+
+/* TABAK */
+.plate {
+  height: 6px;
+  background: #fff;
+  margin-top: 12px;
+  border-radius: 3px;
+}
+
+/* MUM */
+.candle {
+  position: absolute;
+  width: 10px;
+  height: 40px;
+  background: #fff;
+  left: 50%;
+  top: -45px;
+  transform: translateX(-50%);
+  border-radius: 5px;
+}
+
+.candle {
+  position: absolute;
+  width: 10px;
+  height: 42px;
+  background: #fff;
+  left: 50%;
+  top: -45px;
+  transform: translateX(-50%);
+  border-radius: 6px;
+}
+
+
+/* ALEV */
+.flame {
+  position: absolute;
+  width: 12px;
+  height: 18px;
+  background: #f6c453;
+  top: -18px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgba(246,196,83,0.8);
+  animation: flicker 0.2s infinite alternate;
+}
+
+@keyframes flicker {
+  from {
+    transform: translateX(-50%) scale(1);
+    opacity: 0.9;
+  }
+  to {
+    transform: translateX(-50%) scale(1.1);
+    opacity: 1;
+  }
+}
+
+/* YAZI */
+h1 {
+  margin: 0;
+  color: #8c6b5f;
+  font-weight: 300;
+}
+
+p {
+  margin-top: 8px;
+  color: #8c6b5f;
+  font-size: 18px;
+}
+@keyframes drip {
+  0% {
+    height: 20px;
+  }
+  50% {
+    height: 40px;
+  }
+  100% {
+    height: 20px;
+  }
+}
